@@ -21,7 +21,7 @@ Maak een component `Clock` die de huidige digitale tijd weergeeft en deze elke s
 
 **Stap 3** – Importeer `useEffect`:
 ```js
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 ```
 
 **Stap 4** – Maak een `useEffect` met daarin `setInterval` om de tijd elke seconde te updaten. Return een `clearInterval` met je intervalId om dubbele updates te voorkomen:
